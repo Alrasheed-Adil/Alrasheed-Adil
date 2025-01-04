@@ -12,6 +12,15 @@ Welcome to my GitHub profile! 🚀 I'm a passionate **MERN Stack Developer** who
 
 ---
 
+## 📈 GitHub Stats & Activity
+
+<p align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=Alrasheed-Adil&theme=radical&no-frame=true&column=6" />
+</p>
+
+---
+
+
 ## 🛠️ Tech Stack & Tools
 
 <p align="center">
@@ -36,13 +45,6 @@ Welcome to my GitHub profile! 🚀 I'm a passionate **MERN Stack Developer** who
 
 ---
 
-## 📈 GitHub Stats & Activity
-
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=Alrasheed-Adil&theme=radical&no-frame=true&column=6" />
-</p>
-
----
 
 ## 🌍 Let's Connect!
 <p align="center">
