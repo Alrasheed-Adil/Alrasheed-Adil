@@ -28,7 +28,7 @@ Welcome to my GitHub profile! 🚀 I'm a passionate **MERN Stack Developer** who
 
 ## 📈 GitHub Stats
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=AlrasheedAdil&show_icons=true&theme=radical" />
+  <img src="https://github-readme-stats.vercel.app/api?username=Alrasheed-Adil&show_icons=true&theme=radical" />
 </p>
 
 ---
