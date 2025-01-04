@@ -26,10 +26,22 @@ Welcome to my GitHub profile! 🚀 I'm a passionate **MERN Stack Developer** who
 
 ---
 
+## 📊 Most Used Languages
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=AlrasheedAdil&layout=compact&theme=tokyonight" height="180px"/>
+</p>
+
+---
+
 ## 📈 GitHub Stats & Activity
 
 <p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=Alrasheed-Adil&theme=radical&no-frame=true&column=6" />
+  <img src="https://github-readme-stats.vercel.app/api?username=AlrasheedAdil&show_icons=true&theme=tokyonight" height="180px"/>
+</p>
+
+<p align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=AlrasheedAdil&theme=radical&no-frame=true&column=6" />
 </p>
 
 ---
@@ -39,9 +51,12 @@ Welcome to my GitHub profile! 🚀 I'm a passionate **MERN Stack Developer** who
   <a href="https://linkedin.com/in/alrasheedadil">
     <img src="https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
-<!--   <a href="https://yourportfolio.com">
+  <a href="https://twitter.com/alrasheedadil">
+    <img src="https://img.shields.io/badge/Twitter-%231DA1F2.svg?style=for-the-badge&logo=twitter&logoColor=white" />
+  </a>
+  <a href="https://yourportfolio.com">
     <img src="https://img.shields.io/badge/Portfolio-%23000000.svg?style=for-the-badge&logo=web&logoColor=white" />
-  </a> -->
+  </a>
 </p>
 
 ---
