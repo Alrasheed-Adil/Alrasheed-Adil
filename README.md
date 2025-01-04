@@ -48,8 +48,8 @@ Welcome to my GitHub profile! 🚀 I'm a passionate **MERN Stack Developer** who
 
 ## 🌍 Let's Connect!
 <p align="center">
-  <a href="https://linkedin.com/in/alrasheedadil">
-    <img src="https://img.shields.io/badge/-LinkedIn-blue?style=for-the-badge&logo=linkedin&logoColor=white" width="200px" />
+  <a href="https://linkedin.com/in/alrasheedadil" target="_blank">
+    <img src="https://img.shields.io/badge/-LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white" width="150px" />
   </a>
 </p>
 
