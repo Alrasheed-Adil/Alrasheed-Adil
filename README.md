@@ -47,11 +47,10 @@ Welcome to my GitHub profile! 🚀 I'm a passionate **MERN Stack Developer** who
 
 
 ## 🌍 Let's Connect!
-<p align="center">
+
    <a href="https://www.linkedin.com/in/alrasheed-adil-b29810254/" target="_blank">
     <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linkedin/linkedin-original.svg" width="50px" />
   </a>
-</p>
 
 ---
 ⭐ **Feel free to explore my repositories and contribute!**
