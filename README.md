@@ -29,7 +29,7 @@ Welcome to my GitHub profile! 🚀 I'm a passionate **MERN Stack Developer** who
 ## 📊 Most Used Languages
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=AlrasheedAdil&layout=compact&theme=tokyonight" height="180px"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Alrasheed-Adil&layout=compact&theme=tokyonight" height="180px"/>
 </p>
 
 ---
@@ -37,11 +37,11 @@ Welcome to my GitHub profile! 🚀 I'm a passionate **MERN Stack Developer** who
 ## 📈 GitHub Stats & Activity
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=AlrasheedAdil&show_icons=true&theme=tokyonight" height="180px"/>
+  <img src="https://github-readme-stats.vercel.app/api?username=Alrasheed-Adil&show_icons=true&theme=tokyonight" height="180px"/>
 </p>
 
 <p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=AlrasheedAdil&theme=radical&no-frame=true&column=6" />
+  <img src="https://github-profile-trophy.vercel.app/?username=Alrasheed-Adil&theme=radical&no-frame=true&column=6" />
 </p>
 
 ---
