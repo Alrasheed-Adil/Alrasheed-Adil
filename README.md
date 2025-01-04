@@ -39,12 +39,9 @@ Welcome to my GitHub profile! 🚀 I'm a passionate **MERN Stack Developer** who
   <a href="https://linkedin.com/in/alrasheedadil">
     <img src="https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
-  <a href="https://twitter.com/alrasheedadil">
-    <img src="https://img.shields.io/badge/Twitter-%231DA1F2.svg?style=for-the-badge&logo=twitter&logoColor=white" />
-  </a>
-  <a href="https://yourportfolio.com">
+<!--   <a href="https://yourportfolio.com">
     <img src="https://img.shields.io/badge/Portfolio-%23000000.svg?style=for-the-badge&logo=web&logoColor=white" />
-  </a>
+  </a> -->
 </p>
 
 ---
