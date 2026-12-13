@@ -1,13 +1,13 @@
-<h1 align="center">Alrasheed Adil</h1>
+<h1 align="center">Elrasheed Adil</h1>
 
 <p align="center">
-  <b>Full Stack Developer · AWS Certified Solutions Architect – Associate</b><br/>
+  <b>Full Stack Software Engineer · AWS Certified Solutions Architect – Associate</b><br/>
   I build the systems behind service businesses: bookings and appointments, wallets, payments, refunds and the cloud they run on.<br/>
   Riyadh, Saudi Arabia · open to full-stack and cloud roles (on-site or remote)
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/elrasheed-adil-b29810254/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-Alrasheed%20Adil-0a66c2?logo=linkedin&logoColor=white"></a>
+  <a href="https://www.linkedin.com/in/elrasheed-adil-b29810254/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-Elrasheed%20Adil-0a66c2?logo=linkedin&logoColor=white"></a>
   <a href="mailto:elrasheed.dev@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-elrasheed.dev%40gmail.com-d14836?logo=gmail&logoColor=white"></a>
   <a href="https://aws.amazon.com/verification"><img alt="AWS Certified Solutions Architect – Associate" src="https://img.shields.io/badge/AWS-Solutions%20Architect%20Associate-ff9900?logo=amazonwebservices&logoColor=white"></a>
 </p>
@@ -18,10 +18,11 @@
 
 - **Since 2021** shipping web and mobile apps: Strange Logic (London, remote), two years freelancing, and now Clean Life in Riyadh.
 - **Bookings and appointments:** service catalogues, time slots, the booking lifecycle from request to completion, cancellations, and getting the right crew to the right address. Clean Life's bookings, from the customer app and website to the field team app, run on systems I work on.
-- **Payments and loyalty:** at Clean Life I built the loyalty platform (wallet balances, cashback, payment gateway and refund flows) in Next.js and NestJS.
+- **Fintech-grade payments and loyalty:** at Clean Life I built the loyalty platform (digital wallet balances, cashback, payment gateway integration and refund flows) in Next.js and NestJS.
 - **Mobile releases:** I took the Clean Life Customer app through App Store and Google Play review and worked with the React Native (Expo) team.
-- **Cloud and reliability:** I moved Clean Life's production infrastructure from DigitalOcean to Alibaba Cloud and keep it at **99.9% uptime** with Docker, GitHub Actions, Prometheus and Grafana.
-- **Full product ownership:** I take features from the database schema through the API, web and mobile UI to the CI pipeline and the dashboard that shows they work.
+- **Cloud-native and high availability:** I moved Clean Life's production infrastructure from DigitalOcean to Alibaba Cloud and keep its containerised services at **99.9% uptime**, with CI/CD in GitHub Actions and observability in Prometheus and Grafana.
+- **End-to-end ownership:** I take features from database schema and RESTful API design through the web and mobile UI to the CI/CD pipeline and the dashboard that shows they work.
+- **Architecture I work with:** microservices, event-driven and serverless design (AWS Lambda, Step Functions, SNS), infrastructure as code with Terraform, and observability.
 
 Most of that work lives in private company repositories. The projects below are public and show the same kind of work.
 
