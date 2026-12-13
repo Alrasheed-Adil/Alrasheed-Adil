@@ -45,17 +45,22 @@ The books always balance. I built it to show, in code anyone can run, how I appr
 
 ---
 
-### More projects
+### Live products
+
+| Product | What it is | Stack |
+|---|---|---|
+| [**Clean Life Customer App**](https://apps.apple.com/us/app/%D9%83%D9%84%D9%8A%D9%86-%D9%84%D8%A7%D9%8A%D9%81/id6762178871) · App Store | Booking home cleaning in Saudi Arabia. I released it on the App Store and Google Play and took it through store review | React Native, Expo |
+| [**cleanlife.sa**](https://cleanlife.sa) | Clean Life's customer-facing website for its home-cleaning services | Next.js, NestJS, Alibaba Cloud |
+| [**zatedu.com**](https://zatedu.com) | Platform for ZAT, an education consultancy: students browse universities and apply, staff review requests and export them to Excel ([code](https://github.com/Alrasheed-Adil/ZAT-Website)) | React, Express, MongoDB |
+
+### Open-source projects
 
 | Project | What it shows | Stack |
 |---|---|---|
-| [**Observability Stack**](https://github.com/Alrasheed-Adil/observability-stack) | Metrics, logs, traces, uptime, alerts and SLO burn-rate alerting in one command. CI starts the stack, breaks a service and waits for the alert email | Prometheus, Grafana, Loki, Tempo, Alloy, OpenTelemetry |
 | [**Serverless Image Pipeline**](https://github.com/Alrasheed-Adil/aws-serverless-image-pipeline) | Event-driven AWS design: presigned S3 uploads, Step Functions, Lambda, DynamoDB, SNS, CloudFront | AWS, Python |
 | [**GameWarden**](https://github.com/Alrasheed-Adil/GameWarden) | A Windows malware scanner for games and the system changes they make, which explains each threat and lets the user choose what to quarantine | C#, PowerShell, YARA |
 | [**Chemistry Lab**](https://github.com/Alrasheed-Adil/chemistry-game) | Real-time multiplayer game with seven modes, fully bilingual English / Arabic (RTL) | Node.js, Socket.IO |
 | [**Rapid Reach**](https://github.com/Alrasheed-Adil/Rapid_Reach) · [live](https://rapid-reach-eight.vercel.app) | AI-assisted bulk email: write with AI, import contacts from CSV, send through your own SMTP and track the results ([API](https://github.com/Alrasheed-Adil/Rapid_Reach-Api)) | React, Express, MongoDB |
-| [**Dead Debt**](https://github.com/Alrasheed-Adil/Dead-debt) · [live](https://dead-debt.vercel.app) | Debt records with witness details, so debts can be settled if a person passes away ([API](https://github.com/Alrasheed-Adil/Dead-Man-API)) | React, Express, MongoDB |
-| [**Movies Dashboard**](https://github.com/Alrasheed-Adil/movies-dashboard) · [live](https://movies-dashboard-plum.vercel.app) | Interactive data dashboard with filters and charts | React, Chart.js, Tailwind |
 
 ---
 
