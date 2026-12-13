@@ -7,7 +7,7 @@
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/alrasheed-adil-b29810254/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-Alrasheed%20Adil-0a66c2?logo=linkedin&logoColor=white"></a>
+  <a href="https://www.linkedin.com/in/elrasheed-adil-b29810254/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-Alrasheed%20Adil-0a66c2?logo=linkedin&logoColor=white"></a>
   <a href="mailto:elrasheed.dev@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-elrasheed.dev%40gmail.com-d14836?logo=gmail&logoColor=white"></a>
   <a href="https://aws.amazon.com/verification"><img alt="AWS Certified Solutions Architect – Associate" src="https://img.shields.io/badge/AWS-Solutions%20Architect%20Associate-ff9900?logo=amazonwebservices&logoColor=white"></a>
 </p>
@@ -104,5 +104,5 @@ The books always balance. I built it to show, in code anyone can run, how I appr
 
 <p align="center">
   <b>Hiring for full-stack, payments or cloud work?</b> I'd like to hear about it:
-  <a href="https://www.linkedin.com/in/alrasheed-adil-b29810254/">LinkedIn</a> · <a href="mailto:elrasheed.dev@gmail.com">elrasheed.dev@gmail.com</a>
+  <a href="https://www.linkedin.com/in/elrasheed-adil-b29810254/">LinkedIn</a> · <a href="mailto:elrasheed.dev@gmail.com">elrasheed.dev@gmail.com</a>
 </p>
