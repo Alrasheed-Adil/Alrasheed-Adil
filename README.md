@@ -1,45 +1,100 @@
-# Alrasheed Adil
+<h1 align="center">Alrasheed Adil</h1>
 
-**Full Stack Developer · AWS Certified Solutions Architect – Associate · Riyadh, Saudi Arabia**
+<p align="center">
+  <b>Full Stack Developer · AWS Certified Solutions Architect – Associate</b><br/>
+  I build products that handle money: wallets, payments, refunds and the cloud they run on.<br/>
+  Riyadh, Saudi Arabia · open to full-stack and cloud roles (on-site or remote)
+</p>
 
-I build web and mobile products end to end, from the Next.js front end and NestJS API through to the cloud they run on.
-At **Clean Life Company** I built the loyalty platform (wallet, cashback, payments and refunds), shipped the Customer app
-to the App Store and Google Play, and moved our production infrastructure from DigitalOcean to Alibaba Cloud, where it runs at 99.9% uptime.
-
-Most of my day-to-day work is in private company repositories. The projects below are the public ones; **Loyalty Wallet Platform** shows the same kind of payments and wallet work I do at Clean Life, built as an independent open-source project.
+<p align="center">
+  <a href="https://www.linkedin.com/in/alrasheed-adil-b29810254/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-Alrasheed%20Adil-0a66c2?logo=linkedin&logoColor=white"></a>
+  <a href="mailto:elrasheed.dev@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-elrasheed.dev%40gmail.com-d14836?logo=gmail&logoColor=white"></a>
+  <a href="https://aws.amazon.com/verification"><img alt="AWS Certified Solutions Architect – Associate" src="https://img.shields.io/badge/AWS-Solutions%20Architect%20Associate-ff9900?logo=amazonwebservices&logoColor=white"></a>
+</p>
 
 ---
 
-### Featured projects
+### In short
 
-| Project | What it is | Stack |
+- **7+ years** shipping web and mobile apps, from a freelance start to product teams in Riyadh and London.
+- **Payments and loyalty:** at Clean Life I built the loyalty platform (wallet balances, cashback, payment gateway and refund flows) in Next.js and NestJS.
+- **Mobile releases:** I took the Clean Life Customer app through App Store and Google Play review and worked with the React Native (Expo) team.
+- **Cloud and reliability:** I moved Clean Life's production infrastructure from DigitalOcean to Alibaba Cloud and keep it at **99.9% uptime** with Docker, GitHub Actions, Prometheus and Grafana.
+- **Full product ownership:** I take features from the database schema through the API, web and mobile UI to the CI pipeline and the dashboard that shows they work.
+
+Most of that work lives in private company repositories. The projects below are public and show the same kind of work.
+
+---
+
+### ⭐ Flagship: [Loyalty Wallet Platform](https://github.com/Alrasheed-Adil/loyalty-wallet-platform)
+
+A home-services booking platform where customers pay by card, by wallet or both, earn cashback, and get full or partial refunds.
+The books always balance. I built it to show, in code anyone can run, how I approach systems where a small bug costs real money.
+
+| The hard problem | How it's solved |
+|---|---|
+| Balances drifting from history | Double-entry ledger: no balance column, every entry sums to zero |
+| A retried request charging twice | `Idempotency-Key` on checkout; the stored response is replayed |
+| Duplicate or forged gateway webhooks | HMAC signatures, a time window, and event ids deduplicated in the same transaction |
+| Two checkouts spending one balance | Row-level locks, proven by an end-to-end test that fires both at once |
+| Rounding drift over partial refunds | Integer money, with cashback clawback computed on cumulative totals |
+
+**Stack:** NestJS · Prisma · PostgreSQL · Next.js · React Native (Expo) · Docker Compose · GitHub Actions · Terraform (AWS ECS Fargate, RDS, ALB) · Prometheus · Grafana
+
+**Clients:** a Next.js web app with an admin console, and an Expo mobile app for customers (bookings, wallet-first checkout, payment confirmation via webhook). Both use the same API.
+
+---
+
+### More projects
+
+| Project | What it shows | Stack |
 |---|---|---|
-| [**Loyalty Wallet Platform**](https://github.com/Alrasheed-Adil/loyalty-wallet-platform) ⭐ | Service bookings with wallet and card payments, cashback and partial refunds on a double-entry ledger. Idempotent checkout, signed and deduplicated webhooks, row-level locking, e2e tests against PostgreSQL in CI, Terraform for AWS | TypeScript, NestJS, Next.js, PostgreSQL, Docker, Terraform |
-| [**GameWarden**](https://github.com/Alrasheed-Adil/GameWarden) | Windows scanner that checks a game's files and the system changes it made (startup entries, scheduled tasks, services, Defender exclusions, hosts file) for malware, then explains each finding and lets you quarantine it | C#, PowerShell, YARA |
-| [**Serverless Image Pipeline**](https://github.com/Alrasheed-Adil/aws-serverless-image-pipeline) | Event-driven image resize and watermark pipeline: presigned S3 uploads, Step Functions, Lambda, DynamoDB, CloudFront. Graduation project for the AWS Solutions Architect track | AWS, Python |
-| [**Chemistry Lab**](https://github.com/Alrasheed-Adil/chemistry-game) | Real-time multiplayer compatibility game with seven game modes, fully bilingual in English and Arabic (RTL) | JavaScript, Node.js, Socket.IO |
-| [**Rapid Reach**](https://github.com/Alrasheed-Adil/Rapid_Reach) · [live](https://rapid-reach-eight.vercel.app) | AI-assisted bulk email generation and sending, with a separate [API](https://github.com/Alrasheed-Adil/Rapid_Reach-Api) | React, Node.js |
-| [**Dead Debt**](https://github.com/Alrasheed-Adil/Dead-debt) · [live](https://dead-debt.vercel.app) | Debt tracking with a shareable record for when the borrower has passed away, with a separate [API](https://github.com/Alrasheed-Adil/Dead-Man-API) | React, Node.js |
-| [**Movies Dashboard**](https://github.com/Alrasheed-Adil/movies-dashboard) · [live](https://movies-dashboard-plum.vercel.app) | Interactive dashboard over a movies API: Oscar stats, top performers, country and language breakdowns | React, Chart.js, Tailwind |
+| [**Serverless Image Pipeline**](https://github.com/Alrasheed-Adil/aws-serverless-image-pipeline) | Event-driven AWS design: presigned S3 uploads, Step Functions, Lambda, DynamoDB, SNS, CloudFront | AWS, Python |
+| [**GameWarden**](https://github.com/Alrasheed-Adil/GameWarden) | A Windows malware scanner for games and the system changes they make, which explains each threat and lets the user choose what to quarantine | C#, PowerShell, YARA |
+| [**Chemistry Lab**](https://github.com/Alrasheed-Adil/chemistry-game) | Real-time multiplayer game with seven modes, fully bilingual English / Arabic (RTL) | Node.js, Socket.IO |
+| [**Rapid Reach**](https://github.com/Alrasheed-Adil/Rapid_Reach) · [live](https://rapid-reach-eight.vercel.app) | AI-assisted bulk email: write with AI, import contacts from CSV, send through your own SMTP and track the results ([API](https://github.com/Alrasheed-Adil/Rapid_Reach-Api)) | React, Express, MongoDB |
+| [**Dead Debt**](https://github.com/Alrasheed-Adil/Dead-debt) · [live](https://dead-debt.vercel.app) | Debt records with witness details, so debts can be settled if a person passes away ([API](https://github.com/Alrasheed-Adil/Dead-Man-API)) | React, Express, MongoDB |
+| [**Movies Dashboard**](https://github.com/Alrasheed-Adil/movies-dashboard) · [live](https://movies-dashboard-plum.vercel.app) | Interactive data dashboard with filters and charts | React, Chart.js, Tailwind |
 
 ---
 
-### What I work with
+### Experience
 
-- **Front end:** TypeScript, React, Next.js, Tailwind, responsive UI
-- **Back end:** Node.js, NestJS, Express, REST APIs, payment gateways
-- **Mobile:** React Native (Expo), Flutter, App Store and Google Play releases
-- **Data:** PostgreSQL, MongoDB, Firebase, ApsaraDB, Amazon Aurora, DynamoDB
-- **Cloud:** AWS (EC2, S3, Lambda, Step Functions, CloudFront, ALB, Aurora), Alibaba Cloud (ECS, ALB, OSS, ApsaraDB)
-- **DevOps:** Docker, Nginx, GitHub Actions, Jenkins, Prometheus, Grafana
+| | |
+|---|---|
+| **Clean Life Company**, Riyadh · *2024 – present* | Full Stack Developer. Loyalty platform, payments and refunds, Customer app store releases, the field team app, and the cloud migration to Alibaba Cloud at 99.9% uptime |
+| **Strange Logic**, London (remote) · *2022 – 2023* | Full Stack Developer. 10+ React and Node.js web apps, and serverless AWS Lambda automation for 15+ client projects |
+| **Freelance (Fiverr)** · *2018 – 2022* | 30+ client websites and Node.js backends with MongoDB and PostgreSQL |
 
-### Certification
-
-**AWS Certified Solutions Architect – Associate** (Nov 2026 – Nov 2029)
-Validation number `a8710697133442b58d75a7e965a02cec`, verify at [aws.amazon.com/verification](https://aws.amazon.com/verification)
+**B.Sc. Computer Science**, University of Khartoum
 
 ---
 
-### Contact
+### Tools I use every day
 
-[LinkedIn](https://www.linkedin.com/in/alrasheed-adil-b29810254/) · [elrasheed.dev@gmail.com](mailto:elrasheed.dev@gmail.com)
+<p>
+  <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-3178c6?logo=typescript&logoColor=white">
+  <img alt="React" src="https://img.shields.io/badge/React-20232a?logo=react&logoColor=61dafb">
+  <img alt="Next.js" src="https://img.shields.io/badge/Next.js-000000?logo=nextdotjs&logoColor=white">
+  <img alt="NestJS" src="https://img.shields.io/badge/NestJS-e0234e?logo=nestjs&logoColor=white">
+  <img alt="Node.js" src="https://img.shields.io/badge/Node.js-339933?logo=nodedotjs&logoColor=white">
+  <img alt="React Native" src="https://img.shields.io/badge/React%20Native%20(Expo)-000020?logo=expo&logoColor=white">
+  <img alt="Flutter" src="https://img.shields.io/badge/Flutter-02569b?logo=flutter&logoColor=white">
+  <img alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-336791?logo=postgresql&logoColor=white">
+  <img alt="MongoDB" src="https://img.shields.io/badge/MongoDB-47a248?logo=mongodb&logoColor=white">
+  <img alt="AWS" src="https://img.shields.io/badge/AWS-232f3e?logo=amazonwebservices&logoColor=ff9900">
+  <img alt="Alibaba Cloud" src="https://img.shields.io/badge/Alibaba%20Cloud-ff6a00?logo=alibabacloud&logoColor=white">
+  <img alt="Docker" src="https://img.shields.io/badge/Docker-2496ed?logo=docker&logoColor=white">
+  <img alt="Terraform" src="https://img.shields.io/badge/Terraform-7b42bc?logo=terraform&logoColor=white">
+  <img alt="GitHub Actions" src="https://img.shields.io/badge/GitHub%20Actions-2088ff?logo=githubactions&logoColor=white">
+  <img alt="Grafana" src="https://img.shields.io/badge/Grafana-f46800?logo=grafana&logoColor=white">
+</p>
+
+**AWS Certified Solutions Architect – Associate** (Nov 2026 – Nov 2029) · validation number `a8710697133442b58d75a7e965a02cec`, which you can check at [aws.amazon.com/verification](https://aws.amazon.com/verification)
+
+---
+
+<p align="center">
+  <b>Hiring for full-stack, payments or cloud work?</b> I'd like to hear about it:
+  <a href="https://www.linkedin.com/in/alrasheed-adil-b29810254/">LinkedIn</a> · <a href="mailto:elrasheed.dev@gmail.com">elrasheed.dev@gmail.com</a>
+</p>
