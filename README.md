@@ -6,7 +6,7 @@ I build web and mobile products end to end, from the Next.js front end and NestJ
 At **Clean Life Company** I built the loyalty platform (wallet, cashback, payments and refunds), shipped the Customer app
 to the App Store and Google Play, and moved our production infrastructure from DigitalOcean to Alibaba Cloud, where it runs at 99.9% uptime.
 
-Most of my day-to-day work is in private company repositories. The projects below are the public ones.
+Most of my day-to-day work is in private company repositories. The projects below are the public ones; **Loyalty Wallet Platform** shows the same kind of payments and wallet work I do at Clean Life, built as an independent open-source project.
 
 ---
 
@@ -14,6 +14,7 @@ Most of my day-to-day work is in private company repositories. The projects belo
 
 | Project | What it is | Stack |
 |---|---|---|
+| [**Loyalty Wallet Platform**](https://github.com/Alrasheed-Adil/loyalty-wallet-platform) ⭐ | Service bookings with wallet and card payments, cashback and partial refunds on a double-entry ledger. Idempotent checkout, signed and deduplicated webhooks, row-level locking, e2e tests against PostgreSQL in CI, Terraform for AWS | TypeScript, NestJS, Next.js, PostgreSQL, Docker, Terraform |
 | [**GameWarden**](https://github.com/Alrasheed-Adil/GameWarden) | Windows scanner that checks a game's files and the system changes it made (startup entries, scheduled tasks, services, Defender exclusions, hosts file) for malware, then explains each finding and lets you quarantine it | C#, PowerShell, YARA |
 | [**Serverless Image Pipeline**](https://github.com/Alrasheed-Adil/aws-serverless-image-pipeline) | Event-driven image resize and watermark pipeline: presigned S3 uploads, Step Functions, Lambda, DynamoDB, CloudFront. Graduation project for the AWS Solutions Architect track | AWS, Python |
 | [**Chemistry Lab**](https://github.com/Alrasheed-Adil/chemistry-game) | Real-time multiplayer compatibility game with seven game modes, fully bilingual in English and Arabic (RTL) | JavaScript, Node.js, Socket.IO |
