@@ -49,6 +49,7 @@ The books always balance. I built it to show, in code anyone can run, how I appr
 
 | Project | What it shows | Stack |
 |---|---|---|
+| [**Observability Stack**](https://github.com/Alrasheed-Adil/observability-stack) | Metrics, logs, traces, uptime, alerts and SLO burn-rate alerting in one command. CI starts the stack, breaks a service and waits for the alert email | Prometheus, Grafana, Loki, Tempo, Alloy, OpenTelemetry |
 | [**Serverless Image Pipeline**](https://github.com/Alrasheed-Adil/aws-serverless-image-pipeline) | Event-driven AWS design: presigned S3 uploads, Step Functions, Lambda, DynamoDB, SNS, CloudFront | AWS, Python |
 | [**GameWarden**](https://github.com/Alrasheed-Adil/GameWarden) | A Windows malware scanner for games and the system changes they make, which explains each threat and lets the user choose what to quarantine | C#, PowerShell, YARA |
 | [**Chemistry Lab**](https://github.com/Alrasheed-Adil/chemistry-game) | Real-time multiplayer game with seven modes, fully bilingual English / Arabic (RTL) | Node.js, Socket.IO |
