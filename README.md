@@ -2,7 +2,7 @@
 
 <p align="center">
   <b>Full Stack Developer · AWS Certified Solutions Architect – Associate</b><br/>
-  I build products that handle money: wallets, payments, refunds and the cloud they run on.<br/>
+  I build the systems behind service businesses: bookings and appointments, wallets, payments, refunds and the cloud they run on.<br/>
   Riyadh, Saudi Arabia · open to full-stack and cloud roles (on-site or remote)
 </p>
 
@@ -17,6 +17,7 @@
 ### In short
 
 - **7+ years** shipping web and mobile apps, from a freelance start to product teams in Riyadh and London.
+- **Bookings and appointments:** service catalogues, time slots, the booking lifecycle from request to completion, cancellations, and getting the right crew to the right address. Clean Life's bookings, from the customer app and website to the field team app, run on systems I work on.
 - **Payments and loyalty:** at Clean Life I built the loyalty platform (wallet balances, cashback, payment gateway and refund flows) in Next.js and NestJS.
 - **Mobile releases:** I took the Clean Life Customer app through App Store and Google Play review and worked with the React Native (Expo) team.
 - **Cloud and reliability:** I moved Clean Life's production infrastructure from DigitalOcean to Alibaba Cloud and keep it at **99.9% uptime** with Docker, GitHub Actions, Prometheus and Grafana.
@@ -49,6 +50,7 @@ The books always balance. I built it to show, in code anyone can run, how I appr
 
 | Product | What it is | Stack |
 |---|---|---|
+| **Clean Life booking and appointment management** (internal) | The system behind every Clean Life booking: customers pick a service, date and time in the app or on the website, operations staff manage and reschedule appointments, and the field team app shows on-site staff their jobs | Next.js, NestJS, React Native |
 | [**Clean Life Customer App**](https://apps.apple.com/us/app/%D9%83%D9%84%D9%8A%D9%86-%D9%84%D8%A7%D9%8A%D9%81/id6762178871) · App Store | Booking home cleaning in Saudi Arabia. I released it on the App Store and Google Play and took it through store review | React Native, Expo |
 | [**cleanlife.sa**](https://cleanlife.sa) | Clean Life's customer-facing website for its home-cleaning services | Next.js, NestJS, Alibaba Cloud |
 | [**zatedu.com**](https://zatedu.com) | Platform for ZAT, an education consultancy: students browse universities and apply, staff review requests and export them to Excel ([code](https://github.com/Alrasheed-Adil/ZAT-Website)) | React, Express, MongoDB |
