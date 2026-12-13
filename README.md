@@ -16,7 +16,7 @@
 
 ### In short
 
-- **7+ years** shipping web and mobile apps, from a freelance start to product teams in Riyadh and London.
+- **Since 2021** shipping web and mobile apps: Strange Logic (London, remote), two years freelancing, and now Clean Life in Riyadh.
 - **Bookings and appointments:** service catalogues, time slots, the booking lifecycle from request to completion, cancellations, and getting the right crew to the right address. Clean Life's bookings, from the customer app and website to the field team app, run on systems I work on.
 - **Payments and loyalty:** at Clean Life I built the loyalty platform (wallet balances, cashback, payment gateway and refund flows) in Next.js and NestJS.
 - **Mobile releases:** I took the Clean Life Customer app through App Store and Google Play review and worked with the React Native (Expo) team.
@@ -70,9 +70,9 @@ The books always balance. I built it to show, in code anyone can run, how I appr
 
 | | |
 |---|---|
-| **Clean Life Company**, Riyadh · *2024 – present* | Full Stack Developer. Loyalty platform, payments and refunds, Customer app store releases, the field team app, and the cloud migration to Alibaba Cloud at 99.9% uptime |
-| **Strange Logic**, London (remote) · *2022 – 2023* | Full Stack Developer. 10+ React and Node.js web apps, and serverless AWS Lambda automation for 15+ client projects |
-| **Freelance (Fiverr)** · *2018 – 2022* | 30+ client websites and Node.js backends with MongoDB and PostgreSQL |
+| **Clean Life Company**, Riyadh · *Feb 2025 – present* | Software Engineer II (promoted from Software Engineer I in Aug 2025). Booking and appointment system, loyalty platform, payments and refunds, Customer app store releases, the field team app, and the cloud migration to Alibaba Cloud at 99.9% uptime |
+| **Freelance** · *Apr 2023 – Apr 2025* | Web apps for clients with React, Node.js and MongoDB, including the ZAT education platform (zatedu.com) |
+| **Strange Logic**, London (remote) · *Aug 2021 – Apr 2023* | Full Stack Developer. 10+ React and Node.js web apps, and serverless AWS Lambda automation for 15+ client projects |
 
 **B.Sc. Computer Science**, University of Khartoum
 
